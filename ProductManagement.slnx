@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".dockerignore" />
+    <File Path="docker-compose.yml" />
+    <File Path="Dockerfile" />
+  </Folder>
+  <Project Path="API/API.csproj" />
+  <Project Path="Application/Application.csproj" Id="ae666ce7-aee9-451d-aae1-f67a5c0921e6" />
+  <Project Path="Domain/Domain.csproj" Id="a3c1d0ae-1fbe-4af8-9fb4-385c98b1ffb6" />
+  <Project Path="Infrastructure/Infrastructure.csproj" Id="b0968de9-b0f8-4e9b-a95d-255b8aa0843e" />
+  <Project Path="ProductManagement.Tests/ProductManagement.Tests.csproj" Id="ac0a3fb6-d8a4-481e-b20c-db9baa8c9647" />
+</Solution>
